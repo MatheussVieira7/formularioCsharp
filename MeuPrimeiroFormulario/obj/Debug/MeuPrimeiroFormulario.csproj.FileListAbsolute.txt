@@ -1,0 +1,10 @@
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\obj\Debug\MeuPrimeiroFormulario.csproj.AssemblyReference.cache
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\obj\Debug\MeuPrimeiroFormulario.Form1.resources
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\obj\Debug\MeuPrimeiroFormulario.Properties.Resources.resources
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\obj\Debug\MeuPrimeiroFormulario.csproj.GenerateResource.cache
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\obj\Debug\MeuPrimeiroFormulario.csproj.CoreCompileInputs.cache
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\bin\Debug\MeuPrimeiroFormulario.exe.config
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\bin\Debug\MeuPrimeiroFormulario.exe
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\bin\Debug\MeuPrimeiroFormulario.pdb
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\obj\Debug\MeuPrimeiroFormulario.exe
+C:\Users\Alunos\source\repos\MeuPrimeiroFormulario\obj\Debug\MeuPrimeiroFormulario.pdb
